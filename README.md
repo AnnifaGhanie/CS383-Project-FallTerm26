@@ -1,3 +1,1 @@
-# CollegeLectureNotes
-
-This is ment for my notes at school as well as my soon to be project in class. :3
+This is a project for CS383 Machine Learning & Data Science
